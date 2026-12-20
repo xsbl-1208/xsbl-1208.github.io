@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://xsbl-1208.github.io/</id>
+  <title type="text">Liang 的小站</title>
+  <subtitle type="text">记录 · 思考 · 分享</subtitle>
+  <updated>2026-12-20T00:00:00.000Z</updated>
+  <author><name>Liang</name></author>
+  <link rel="alternate" href="https://xsbl-1208.github.io/"/>
+  <link rel="self" href="https://xsbl-1208.github.io/atom.xml"/>
+  <generator uri="https://github.com/CuteLeaf/Firefly">Firefly v6.17.0</generator>
+    <entry>
+      <id>https://xsbl-1208.github.io/posts/hello-world/</id>
+      <title type="text">你好，世界</title>
+      <published>2026-12-20T00:00:00.000Z</published>
+      <updated>2026-12-20T00:00:00.000Z</updated>
+      <author><name>Liang</name></author>
+      <link rel="alternate" href="https://xsbl-1208.github.io/posts/hello-world/"/>
+      <summary type="text">这是本站的第一篇文章，记录博客正式开张，以及以后打算在这里写些什么。</summary>
+      <content type="html"><![CDATA[<section><h2>博客开张<a href="#博客开张"><span>#</span></a></h2><p>今天把博客搭起来了，用的是 Astro + Firefly 主题。</p><p>工作流很简单：</p><ol>
+<li>在 <code>src/content/posts/</code> 里新建一个 <code>.md</code> 文件</li>
+<li>文件开头写上标题、日期、标签</li>
+<li>下面直接写 Markdown 正文</li>
+<li>保存，浏览器刷新就能看到</li>
+</ol></section>
+<section><h2>以后写什么<a href="#以后写什么"><span>#</span></a></h2><ul>
+<li>学习笔记：课程、实验、踩过的坑</li>
+<li>技术折腾：环境配置、代码片段、报错排查</li>
+<li>生活随想：读过的书、看过的电影、值得记住的瞬间</li>
+</ul></section>
+<section><h2>一点小提醒<a href="#一点小提醒"><span>#</span></a></h2><p>写文章时最常用的几个语法：</p><div><figure><figcaption></figcaption><pre><code><div><div><div>1</div></div><div><span>**加粗**</span><span>、</span><span>*斜体*</span><span>、</span><span><span>`</span><span>行内代码</span><span>`</span></span></div></div><div><div><div>2</div></div><div>
+</div></div><div><div><div>3</div></div><div><span><span>-</span><span> 无序列表</span></span></div></div><div><div><div>4</div></div><div><span><span>1.</span><span> 有序列表</span></span></div></div><div><div><div>5</div></div><div>
+</div></div><div><div><div>6</div></div><div><span>&gt; 引用</span></div></div><div><div><div>7</div></div><div>
+</div></div><div><div><div>8</div></div><div><span>[</span><span>链接</span><span>]</span><span><span>(</span><span>https://astro.build</span><span>)</span></span></div></div></code></pre><div><div></div><div></div></div></figure></div><p>就这样，先开个头。</p></section>]]></content>
+    </entry>
+</feed>
