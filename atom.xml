@@ -4,7 +4,7 @@
   <title type="text">Liang 的小站</title>
   <subtitle type="text">记录 · 思考 · 分享</subtitle>
   <updated>2026-12-20T00:00:00.000Z</updated>
-  <author><name>Liang</name></author>
+  <author><name>云生结海楼</name></author>
   <link rel="alternate" href="https://xsbl-1208.github.io/"/>
   <link rel="self" href="https://xsbl-1208.github.io/atom.xml"/>
   <generator uri="https://github.com/CuteLeaf/Firefly">Firefly v6.17.0</generator>
@@ -13,7 +13,7 @@
       <title type="text">你好，世界</title>
       <published>2026-12-20T00:00:00.000Z</published>
       <updated>2026-12-20T00:00:00.000Z</updated>
-      <author><name>Liang</name></author>
+      <author><name>云生结海楼</name></author>
       <link rel="alternate" href="https://xsbl-1208.github.io/posts/hello-world/"/>
       <summary type="text">这是本站的第一篇文章，记录博客正式开张，以及以后打算在这里写些什么。</summary>
       <content type="html"><![CDATA[<section><h2>博客开张<a href="#博客开张"><span>#</span></a></h2><p>今天把博客搭起来了，用的是 Astro + Firefly 主题。</p><p>工作流很简单：</p><ol>
